@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Noto+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec13c8",
+                        "background-light": "#f8f6f8",
+                        "background-dark": "#22101f",
+                    },
+                    fontFamily: {
+                        "display": ["Noto Serif", "serif"],
+                        "sans": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: "Noto Sans", sans-serif;
+        }
+        h1, h2, h3, .font-display {
+            font-family: "Noto Serif", serif;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="fixed top-0 z-50 w-full border-b border-primary/20 bg-background-dark/80 backdrop-blur-md px-6 lg:px-20 py-4">
+<div class="max-w-7xl mx-auto flex items-center justify-between">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-3xl">auto_awesome</span>
+<h2 class="text-slate-100 text-xl font-bold tracking-tight font-display italic">ELIXIR LUXE</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-slate-100 hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest" href="index.html" >Home</a>
+<a class="text-slate-100 hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest" href="#process">Process</a>
+<a class="text-slate-100 hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest" href="collection.html">Collections</a>
+<a class="text-slate-100 hover:text-primary transition-colors text-sm font-medium uppercase tracking-widest" href="#contact">Contact</a>
+
+</nav>
+<div class="flex items-center gap-6">
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center rounded-full h-10 px-6 bg-primary text-white text-xs font-bold uppercase tracking-widest hover:opacity-90 transition-opacity">
+                        Shop Now
+                    </button>
+</div>
+</div>
+</header>
+<main class="flex-1 pt-20">
+<section class="relative h-[80vh] w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-gradient-to-b from-background-dark/60 via-background-dark/20 to-background-dark z-10"></div>
+<img class="w-full h-full object-cover" data-alt="Dreamy landscape of lavender fields in Grasse France" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCwdyuI6DGXZGVHKS5s3KDES2JQO3prpscyu-kzFesEYsWUrbUHAQiHfEjTc2NGrXTWf0fmQM8FdYMuMyF9RAMTl_MGIfHkGeWd6BYvnvdT_n1SALKYKjC0KxHvvICbLq2TUOzWeQSWVRcWt4p3393lRPHWE_4BMgwzMFwIOXokqVkTjS7PH4NDI0FHsPmdW1s9UC3fCoroWNVw-1jpODp9z3zJP8JcbwENruN_cZNOua0v-OZVJbkXkCIKFHC8tcpcvVQaJlN_joQ"/>
+</div>
+<div class="relative z-20 text-center px-4 max-w-4xl">
+<span class="text-primary uppercase tracking-[0.4em] text-xs font-bold mb-4 block">Est. 1924</span>
+<h1 class="text-white text-5xl md:text-7xl font-bold leading-tight mb-6">A Century of Fragrance</h1>
+<p class="text-slate-200 text-lg md:text-xl font-light italic leading-relaxed max-w-2xl mx-auto">
+                        From the sun-drenched fields of Grasse to the modern ateliers of Paris, we have spent a hundred years perfecting the invisible art.
+                    </p>
+</div>
+</section>
+<section class="py-24 px-6 lg:px-20 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="space-y-8">
+<h2 class="text-4xl font-bold text-slate-100 leading-tight">The Heritage of Grasse</h2>
+<div class="space-y-6 text-slate-400 leading-relaxed text-lg">
+<p>Our story began in a small laboratory nestled in the heart of Provence. It was here that Jean-Pierre Valmont first discovered the unique synergy between wild flora and traditional distillation.</p>
+<p>We honor the ancestral methods passed down through four generations of master perfumers, ensuring every drop carries the weight of history and the lightness of a memory.</p>
+</div>
+<div class="pt-6 border-l-2 border-primary/40 pl-8 italic text-slate-300">
+                            "Perfume is a time machine; it captures a moment and preserves it in a crystal bottle forever."
+                        </div>
+</div>
+<div class="relative group">
+<div class="absolute -inset-4 bg-primary/10 rounded-xl -rotate-2 group-hover:rotate-0 transition-transform"></div>
+<img class="relative rounded-lg shadow-2xl w-full grayscale hover:grayscale-0 transition-all duration-700" data-alt="Vintage black and white photo of perfume bottles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC4w6PG91vAe0HcS9aXDFEyiYVjFynik2x2p8rQ0Kj48WZM7s3Yjy85Uxy8D-21pSuJt24PVRGfSdJCpTl5-hkkx_nrH162cHH02msAp4wmfM6J2k1vkfG4Z0nASUv94YYPuxxm41X4ndKl0V1b4cj4AispWhCC_v7ALo_fY49wAviKOloVUYnH8tEsM5dOj9mBvBj_fVUlJS9n_9eSN6s5SgXzHyPbP_72OXaGCDlg7HZFxNjQnXsEYVAwWtc1-CZtsCfE_k3KGqk"/>
+</div>
+</div>
+</section>
+<section class="bg-primary/5 py-24">
+<div class="max-w-7xl mx-auto px-6 lg:px-20">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-bold text-slate-100 mb-4" id="process">The Alchemical Process</h2>
+<div class="w-24 h-1 bg-primary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="flex flex-col gap-6">
+<div class="aspect-[4/5] overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="Close up of essential oil distillation equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDBe5RQPUCJyV8oxqsmn_13F5OWlFvtAcp9hYvoYSVZDRVq2IlBR--6pd8wIJ6scZGjNZBhgeU7FgBrAXEL7cEsx6gtysWSLsEk92c05ucYwKmqXhML7W52ByUljo7Gf007vU_xlqfnEkas7PU5J7nbeC5M-XbkagmqbX2C5rWOzp8Aa5krEoRD0R7qS0iYU89FgmMDMm7oPoLvaa6GUFaBvr8_EG1KtqNbyWdGPRsAnDihOlYUwf9y_7KHZ3etaii-fbM7Dno6MQY"/>
+</div>
+<div class="space-y-2">
+<h3 class="text-xl font-bold text-slate-100">Cold Extraction</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Preserving the delicate molecular structure of citrus and rare petals through temperature-controlled pressing.</p>
+</div>
+</div>
+<div class="flex flex-col gap-6 md:mt-12">
+<div class="aspect-[4/5] overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="Perfumer mixing ingredients in a laboratory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAHRQZ_ROYYrfrZZMZo8ie1VedeCeywelAmyXctJhpOU-mpKd58sRqxQuEQciI89ka6IeB67GhXVQrF8u8jjO0MslNVkAV4HXvORcooloVs_AZ6nv8tBCSwCYUIBXk7XfRHq4ZVNf9rj1uE14kBP_tuzrCkYOmfvdIBhYoa3_Jsa4lEQbo8U3hcBYG5jP5tNakKtRREZM5wVpITl6Rgw_TplGqlWD-BeoLPI1joT9ZlwqzEKaX65jeS6qJ6EWaoMgXC8FP-7YbKa38"/>
+</div>
+<div class="space-y-2">
+<h3 class="text-xl font-bold text-slate-100">Steam Distillation</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Using pure mountain spring water vapor to gently draw out the soul of woods and resins.</p>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<div class="aspect-[4/5] overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover hover:scale-105 transition-transform duration-500" data-alt="Aged perfume barrels in a cellar" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH7v_DEuuFSIO4WYqFhN_Knc4MXOc6x3KbNo703OloqYxxDdr_fL023c7JT_0T7e2hP0Xjyarni3bPRFtyrqmo-a6d-OYROTU2C08hIDLaWO1BKA_WQfW-2yMcZr31fUoBWhA2t3HapIM7CzhZ4jRXkszo1bAjFqadxLIFdWqJ9kbS-iH_YTCmAnv2PGPCXaAYv_19BvmKpY4PYLG4NN3X4k4bHovr0ih-lichr6O3V3LOdn2eGXSZ3Jk1z5q3Fp71cJB5fdEoZFM"/>
+</div>
+<div class="space-y-2">
+<h3 class="text-xl font-bold text-slate-100">Maturation</h3>
+<p class="text-slate-400 text-sm leading-relaxed">Allowing the raw essences to marry in dark, cool cellars for six months before bottling.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 px-6 lg:px-20 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-5 gap-16 items-center">
+<div class="lg:col-span-2">
+<div class="relative inline-block">
+<img class="rounded-2xl shadow-2xl" data-alt="Professional portrait of a male master perfumer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkXWNGt7bnSiGIvQJ8v6jr8gNMJ_Cmw8NJqPWVXr9P64AX_RR6928yxD62e-jly9li9-xrUfAg1XQXjWd14S40Iokawa_fSNOtzWC0h8kUmC-5TD7MmcS4LdbtQECLjTlxyQv2O4nAYnBfXoQoYgYK-IUFcFM1yONgp6dZhdEzF9Eom3JADT822e-zZJbTIVgdcUMf-gv0ADwBYrRixLEa4J91nlZWfhWJQ-SKQ1kne5gdYHIUyQVqXzOI6x-SHgpnOzLiuaE7Ds8"/>
+<div class="absolute -bottom-6 -right-6 p-6 bg-primary rounded-xl text-white shadow-xl">
+<span class="material-symbols-outlined text-4xl">science</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-3 space-y-8">
+<div>
+<span class="text-primary uppercase tracking-widest text-xs font-bold mb-2 block">Master Perfumer</span>
+<h2 class="text-4xl font-bold text-slate-100">Meet 'The Nose': Marc-Antoine</h2>
+</div>
+<p class="text-slate-400 text-lg leading-relaxed">
+                            With an olfactory memory of over 3,000 individual notes, Marc-Antoine approaches scent like a composer approaches a symphony. His philosophy is one of restraint and precision, seeking the "perfect imbalance" that makes a fragrance unforgettable.
+                        </p>
+<div class="space-y-4">
+<p class="text-slate-100 font-display italic text-2xl">"A scent should never precede the woman, but rather follow her like a secret."</p>
+<div class="pt-4">
+<span class="text-primary font-display text-4xl italic opacity-80">Marc-Antoine Valmont</span>
+<p class="text-slate-500 text-xs mt-2 uppercase tracking-[0.2em]">Signature of the Artisan</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="relative py-24 bg-background-dark border-t border-primary/10 overflow-hidden">
+<div class="absolute top-0 right-0 opacity-10">
+<span class="material-symbols-outlined text-[400px]">local_florist</span>
+</div>
+<div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+<h2 class="text-3xl font-bold text-slate-100 mb-8">Our Global Boutiques</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-6 bg-white/5 rounded-xl border border-white/10 hover:border-primary/50 transition-colors">
+<h4 class="text-primary font-bold mb-2">Paris</h4>
+<p class="text-slate-400 text-sm">24 Rue du Faubourg Saint-Honoré</p>
+</div>
+<div class="p-6 bg-white/5 rounded-xl border border-white/10 hover:border-primary/50 transition-colors">
+<h4 class="text-primary font-bold mb-2">New York</h4>
+<p class="text-slate-400 text-sm">712 Fifth Avenue, Manhattan</p>
+</div>
+<div class="p-6 bg-white/5 rounded-xl border border-white/10 hover:border-primary/50 transition-colors">
+<h4 class="text-primary font-bold mb-2">Tokyo</h4>
+<p class="text-slate-400 text-sm">Ginza Six, 6-10-1 Ginza</p>
+</div>
+</div>
+<div class="mt-16">
+<img class="rounded-2xl opacity-80 hover:opacity-100 transition-opacity duration-700 shadow-2xl" data-alt="Luxury perfume store interior with elegant lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDuzRMgO10r1UR-HBV5oheAyODxjATVbWz8v2mXBqX4dBVUJwH6zzT5yXmkGnyHrm__dxrTML0Kto3N94WJ97J-Ooy1cCvkKkAQmkS_Emm_LoWyY8TFXtTGpLr8HBmbaZudiMMpQibIja5uuiowmtO6-UCgM26ErZkE-4FLvu5ZpBu9rfjBncwf4Mqc4Uk_E-pb_p5dRBpctD59WwGZHGQQufI_aH_VE7WfukyUXzjXAA5s0P4_1y-SLS3geDNnBbv0nCSU6nDUOQ"/>
+</div>
+</div>
+</section>
+</main>
+<footer class="bg-background-dark border-t border-primary/20 py-16 px-6 lg:px-20" id="contact">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-start gap-12">
+<div class="max-w-xs space-y-6">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-2xl">auto_awesome</span>
+<h2 class="text-slate-100 text-lg font-bold tracking-tight font-display italic">Essence de Luxe</h2>
+</div>
+<p class="text-slate-500 text-sm leading-relaxed">Crafting olfactory masterpieces since 1924. Sustainable luxury, bottled with intention.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-12">
+<div class="space-y-4">
+<h4 class="text-slate-100 text-xs font-bold uppercase tracking-widest">Heritage</h4>
+<ul class="text-slate-500 text-sm space-y-2">
+<li><a class="hover:text-primary" href="#">Our Story</a></li>
+<li><a class="hover:text-primary" href="#">Grasse Fields</a></li>
+<li><a class="hover:text-primary" href="#">Archives</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-slate-100 text-xs font-bold uppercase tracking-widest">Customer Care</h4>
+<ul class="text-slate-500 text-sm space-y-2">
+<li><a class="hover:text-primary" href="#">Shipping</a></li>
+<li><a class="hover:text-primary" href="#">Returns</a></li>
+<li><a class="hover:text-primary" href="#">Contact Us</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-slate-100 text-xs font-bold uppercase tracking-widest">Follow</h4>
+<div class="flex gap-4">
+<a class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">camera</span>
+</a>
+<a class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-white/5 text-center">
+<p class="text-slate-600 text-xs uppercase tracking-widest">© 2024 Essence de Luxe. All rights reserved.</p>
+</div>
+</footer>
+</div>
+</body></html>
